@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <title>Relaxed Zone</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="backgroundImage"></div>
+      <div class="all_content_container">
+        <aside class="side_container" id="aside">
+          <div class="side">
+            <div class="logo_container" id="logo_container">
+              <a class="logo" href="../index.php">RZ.</a>
+            </div>
+            <div class="open_close_menu">
+              <i
+                class="ph ph-x close_btn"
+                id="close_btn"
+                onclick="navigationOpenClose('close')"
+              ></i>
+              <i
+                class="ph ph-list open_btn"
+                id="open_btn"
+                onclick="navigationOpenClose('open')"
+              ></i>
+            </div>
+            <div class="side_navBar" id="side_navBar">
+              <ul>
+                <li>
+                  <div>
+                    <i class="ph ph-moon"></i>
+                  </div>
+                  <a href="sleep.php">Sleep</a>
+                </li>
+                <li>
+                  <div>
+                    <i class="ph ph-music-note"></i>
+                  </div>
+                  <a href="music.php">Music</a>
+                </li>
+                <li>
+                  <div>
+                    <i class="ph ph-peace"></i>
+                  </div>
+                  <a href="meditation.php">Meditation</a>
+                </li>
+                <li>
+                  <div>
+                    <i class="ph ph-circles-three"></i>
+                  </div>
+                  <a href="stressless.php">Stressless</a>
+                </li>
+                <li>
+                  <div>
+                    <i class="ph ph-mountains"></i>
+                  </div>
+                  <a href="scenes.php">Scenes</a>
+                </li>
+              </ul>
+            </div>
+            <div class="login_btn" id="logout_btn">
+              <a href="login.html">Logout</a>
+            </div>
+            <div class="login_btn" id="logout_btn">
+              <form action="../backend/logout.back.php">
+                <button type="submit" name="submit">Logout</button>
+              </form>
+            </div>
+          </div>
+        </aside>
+        <div class="header_main_container">
+          <header>
+            <p class="page_title">Music</p>
+            <div class="name_search">
+              <input type="text" name="search" placeholder="Search..." />
+              <i class="ph ph-magnifying-glass"></i>
+            </div>
+          </header>
+
+          <section>
+            <div class="big_img" id="big_img">
+              <button onclick="increaseImageSize('close')">close</button>
+              <img src="" alt="" id="img_link" />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://e0.pxfuel.com/wallpapers/43/268/desktop-wallpaper-%D9%A5%EF%BB%BF%E1%83%A6%E0%B3%8B%C6%B8%CC%B5%CC%A1%D3%9C%CC%B5%CC%A8%CC%84%C6%B7%E1%83%A6%E0%B3%8B%E2%99%A5-beautiful-nature-scenes-waterfall-nature-waterfall-pink-waterfall.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/' + '/e0.pxfuel.com/wallpapers/43/268/desktop-wallpaper-%D9%A5%EF%BB%BF%E1%83%A6%E0%B3%8B%C6%B8%CC%B5%CC%A1%D3%9C%CC%B5%CC%A8%CC%84%C6%B7%E1%83%A6%E0%B3%8B%E2%99%A5-beautiful-nature-scenes-waterfall-nature-waterfall-pink-waterfall.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://i.ytimg.com/vi/BHACKCNDMW8/maxresdefault.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/' + '/i.ytimg.com/vi/BHACKCNDMW8/maxresdefault.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://i.ytimg.com/vi/yrTP-k26e94/maxresdefault.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/i.ytimg.com/vi/yrTP-k26e94/maxresdefault.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://cdn.wallpapersafari.com/74/35/Cx1Up8.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/cdn.wallpapersafari.com/74/35/Cx1Up8.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://hips.hearstapps.com/hmg-prod/images/nature-quotes-landscape-1648265648.jpg?crop=1.00xw:0.752xh;0,0.0817xh&resize=1200:*"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/hips.hearstapps.com/hmg-prod/images/nature-quotes-landscape-1648265648.jpg?crop=1.00xw:0.752xh;0,0.0817xh&resize=1200:*')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://e0.pxfuel.com/wallpapers/43/268/desktop-wallpaper-%D9%A5%EF%BB%BF%E1%83%A6%E0%B3%8B%C6%B8%CC%B5%CC%A1%D3%9C%CC%B5%CC%A8%CC%84%C6%B7%E1%83%A6%E0%B3%8B%E2%99%A5-beautiful-nature-scenes-waterfall-nature-waterfall-pink-waterfall.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/' + '/e0.pxfuel.com/wallpapers/43/268/desktop-wallpaper-%D9%A5%EF%BB%BF%E1%83%A6%E0%B3%8B%C6%B8%CC%B5%CC%A1%D3%9C%CC%B5%CC%A8%CC%84%C6%B7%E1%83%A6%E0%B3%8B%E2%99%A5-beautiful-nature-scenes-waterfall-nature-waterfall-pink-waterfall.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://i.ytimg.com/vi/BHACKCNDMW8/maxresdefault.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/' + '/i.ytimg.com/vi/BHACKCNDMW8/maxresdefault.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://i.ytimg.com/vi/yrTP-k26e94/maxresdefault.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/i.ytimg.com/vi/yrTP-k26e94/maxresdefault.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://cdn.wallpapersafari.com/74/35/Cx1Up8.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/cdn.wallpapersafari.com/74/35/Cx1Up8.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://hips.hearstapps.com/hmg-prod/images/nature-quotes-landscape-1648265648.jpg?crop=1.00xw:0.752xh;0,0.0817xh&resize=1200:*"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/hips.hearstapps.com/hmg-prod/images/nature-quotes-landscape-1648265648.jpg?crop=1.00xw:0.752xh;0,0.0817xh&resize=1200:*')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://e0.pxfuel.com/wallpapers/43/268/desktop-wallpaper-%D9%A5%EF%BB%BF%E1%83%A6%E0%B3%8B%C6%B8%CC%B5%CC%A1%D3%9C%CC%B5%CC%A8%CC%84%C6%B7%E1%83%A6%E0%B3%8B%E2%99%A5-beautiful-nature-scenes-waterfall-nature-waterfall-pink-waterfall.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/' + '/e0.pxfuel.com/wallpapers/43/268/desktop-wallpaper-%D9%A5%EF%BB%BF%E1%83%A6%E0%B3%8B%C6%B8%CC%B5%CC%A1%D3%9C%CC%B5%CC%A8%CC%84%C6%B7%E1%83%A6%E0%B3%8B%E2%99%A5-beautiful-nature-scenes-waterfall-nature-waterfall-pink-waterfall.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://i.ytimg.com/vi/BHACKCNDMW8/maxresdefault.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/' + '/i.ytimg.com/vi/BHACKCNDMW8/maxresdefault.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://i.ytimg.com/vi/yrTP-k26e94/maxresdefault.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/i.ytimg.com/vi/yrTP-k26e94/maxresdefault.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://cdn.wallpapersafari.com/74/35/Cx1Up8.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/cdn.wallpapersafari.com/74/35/Cx1Up8.jpg')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://hips.hearstapps.com/hmg-prod/images/nature-quotes-landscape-1648265648.jpg?crop=1.00xw:0.752xh;0,0.0817xh&resize=1200:*"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/hips.hearstapps.com/hmg-prod/images/nature-quotes-landscape-1648265648.jpg?crop=1.00xw:0.752xh;0,0.0817xh&resize=1200:*')"
+              />
+            </div>
+            <div class="videos_container">
+              <img
+                src="https://cdn.wallpapersafari.com/74/35/Cx1Up8.jpg"
+                alt="scene.jpg"
+                onclick="increaseImageSize('https:/'+'/cdn.wallpapersafari.com/74/35/Cx1Up8.jpg')"
+              />
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript" src="script.js"></script>
+  </body>
+</html>
